@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusFlow — Pomodoro & Task Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>FocusFlow</h1>
+      <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+    <section class="timer-card">
+      <div class="modes">
+        <button class="mode-btn active" data-time="25">Focus</button>
+        <button class="mode-btn" data-time="5">Short Break</button>
+        <button class="mode-btn" data-time="15">Long Break</button>
+      </div>
+      <div id="time-display">25:00</div>
+      <div class="controls">
+        <button id="start-btn" class="primary">Start</button>
+        <button id="reset-btn">Reset</button>
+      </div>
+    </section>
+    <section class="tasks-card">
+      <h2>Tasks</h2>
+      <form id="task-form">
+        <input type="text" id="task-input" placeholder="What are you working on?" required />
+        <button type="submit" class="primary">Add</button>
+      </form>
+      <ul id="task-list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
